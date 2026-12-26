@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Русский к зачёту · Вариант 2</title>
+<style>
+:root{color-scheme:light;--text:#142f2b;--green:#006451;--muted:#4b625c;--line:#c8dad2;--paper:#fbfdf8;--soft:#e9f4ed;--warm:#f6edce}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.7rem}
+body{margin:0;background:#f1f5ee;color:var(--text);font:17px/1.58 system-ui,sans-serif}
+h1,h2,h3,p{margin:0 0 .75rem}h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.04;letter-spacing:-.065em}h2{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.15;letter-spacing:-.037em}h3{font-size:1.17rem}a{color:var(--green);text-underline-offset:.18em}b,strong{font-weight:720}
+.wrap{width:min(980px,100% - 2rem);margin-inline:auto}
+.hero{background:#153e35;color:white;border-bottom:5px solid #efbc62;padding:clamp(2.5rem,8vw,5rem) 0}
+.hero p{max-width:38rem;color:#deeee6}.hero a{display:inline-block;background:var(--warm);color:var(--text);text-decoration:none;padding:.55rem .95rem;border-radius:.45rem;font-weight:700}
+nav{position:sticky;z-index:1;top:0;background:var(--paper);border-bottom:1px solid var(--line);overflow:auto}
+nav .wrap{display:flex;gap:1.25rem;white-space:nowrap;align-items:center;min-height:3.3rem;font-size:.95rem}
+main section{padding-block:2rem;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:.9rem}
+article,fieldset,.callout{background:var(--paper);border:1px solid var(--line);border-radius:.68rem;padding:1rem}
+.callout{background:var(--soft);margin:.8rem 0}.callout p:last-child,article p:last-child{margin-bottom:0}
+ul,ol{padding-inline-start:1.45rem;margin:.5rem 0}.schedule li+li{margin-top:.34rem}
+details{background:var(--paper);border:1px solid var(--line);border-radius:.5rem;margin:.55rem 0;padding:.6rem .9rem}
+details[open]>*:not(summary):first-of-type{margin-top:.65rem}
+summary{cursor:pointer;font-weight:700;color:var(--green)}
+table{width:100%;border-collapse:collapse;font-size:.96rem}
+td,th{text-align:left;vertical-align:top;padding:.45rem;border-bottom:1px solid var(--line)}
+tbody tr:last-child>*{border-bottom:0}th[scope=row]{white-space:nowrap}
+fieldset{min-width:0;margin:0 0 .7rem}legend{font-weight:720;padding:0 .25rem}
+.options{display:grid;gap:.22rem}
+label{display:flex;align-items:baseline;gap:.55rem;cursor:pointer}
+input{accent-color:var(--green)}input[type=text],textarea{font:inherit;width:min(100%,32rem);border:1px solid #7a9688;background:white;border-radius:.35rem;padding:.45rem .6rem;color:var(--text)}
+textarea{display:block;width:100%;min-height:5rem;resize:vertical;margin:.5rem 0}
+button{font:inherit;font-weight:700;border:1px solid var(--green);border-radius:.45rem;padding:.4rem .8rem;background:var(--green);color:white;cursor:pointer}
+button.secondary{color:var(--green);background:var(--paper)}button[disabled]{opacity:.55;cursor:default}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}.feedback{margin:.65rem 0 0;font-size:.97rem}
+.correct{border-left:4px solid #14834f}.wrong{border-left:4px solid #a74821}
+.muted{color:var(--muted);font-size:.94rem}.model li{margin-bottom:.22rem}.model table{max-width:42rem}.clock{font-variant-numeric:tabular-nums;font-weight:700;align-self:center}
+:focus-visible{outline:3px solid #a76700;outline-offset:3px}
+footer{padding:1.5rem 0;color:var(--muted);font-size:.95rem}
+@media(max-width:550px){body{font-size:16px}.wrap{width:calc(100% - 1.3rem)}th,td{padding:.37rem}main section{padding-block:1.5rem}}
+.hero{background:#193854}
+section{scroll-margin-top:.25rem}
+.quiz-meta{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1rem}
+.quiz-meta label{cursor:default}
+select{font:inherit;color:var(--text);background:var(--paper);border:1px solid #7a9688;border-radius:.35rem;padding:.3rem}
+.match{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.5rem}
+.match label{display:grid;gap:.2rem}
+.keys-list li{padding:.4rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.keys-list li:last-child{border-bottom:0}
+.feedback[hidden],fieldset[hidden]{display:none}
+.split{display:block;color:var(--muted)}
+.hero a:focus-visible{outline-color:white}
+@media print{nav,.hero a,.actions,.quiz-meta,#variant form,#drill form{display:none}.hero{padding:1rem;color:#111;background:white}.hero p{color:#111}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<h1>Русский к зачёту<br>Вариант 2</h1>
+<p>25 вопросов из присланных материалов, четыре письменных разбора и короткая проверка на новых примерах.</p>
+<div class="actions">
+<a href="#variant">Начать вариант</a>
+<a href="./">К первой части</a>
+</div>
+</div></header>
+<nav aria-label="Разделы"><div class="wrap">
+<a href="#plan">План</a><a href="#variant">25 вопросов</a><a href="#analyses">Разборы</a><a href="#drill">Новые задания</a><a href="#keys">Ответы</a>
+</div></nav>
+<main class="wrap">
+<section id="plan"><h2>Как пройти этот файл</h2>
+<div class="grid">
+<article><h3>Если есть час</h3><ol>
+<li>20 минут — реши вариант, проверь ответы и отметь ошибки.</li>
+<li>20 минут — напиши четыре разбора из билета, затем сверься с образцами.</li>
+<li>20 минут — пройди новые задания и повтори вопросы, в которых ошибся.</li>
+</ol></article>
+<article><h3>Если есть 15 минут</h3><ol>
+<li>6 минут — реши № 2, 4, 17, 19, 21, 22, 23 и 25.</li>
+<li>6 минут — по памяти запиши скелет каждого разбора и сравни с образцами.</li>
+<li>3 минуты — исправь ошибки, проговори пропущенные правила.</li>
+</ol></article>
+</div>
+<div class="callout"><p>По формулировкам присланный ключ совпадает с вариантом 2 ОКР. Текст переписки обрывается на № 22. Недостающие задания и слова для разбора взяты из твоих фотографий. О заменах на экзамене в переписке сказано со слов знакомой. Тексты замен там отсутствуют, поэтому ниже добавлены новые примеры на те же правила.</p></div>
+<details><summary>Четыре приёма, которые пригодятся в тесте</summary>
+<ul>
+<li><b>Звуки.</b> Начни с числа букв. Прибавь один за Е, Ё, Ю или Я в начале слова, после гласной либо ь/ъ. Вычти один за каждый ь/ъ и непроизносимый согласный. Проверяй звонкость на слух: на конце слова и перед глухим парный звонкий обычно оглушается.</li>
+<li><b>Формы.</b> Для родительного множественного подставь «много», для именительного — «кто? что?». Проговори: «много татар, сто ампер» и «офицеры, лекторы», рядом «мастера́, директора́».</li>
+<li><b>Корень и основа.</b> Для корня ищи родственные слова по смыслу. Из основы убери окончание и формообразующие суффиксы. Изучай выделение на листе: в «разуть» можно знать корень и всё равно ошибиться, если пропустить, что выделено «раз-».</li>
+<li><b>Орфография.</b> Подчеркни, что просят найти: слитно, раздельно, одна буква во всех словах или НН. В рядах выпиши букву для каждого пропуска. В кратком страдательном причастии пиши одну Н: «были потрясены».</li>
+</ul></details>
+</section>
+<section id="variant">
+<h2>25 вопросов варианта 2</h2>
+<p>Можешь решать подряд или проверять блоками. Вопросы с несколькими ответами отмечаются флажками.</p>
+<div class="quiz-meta">
+<label for="duration">Таймер</label>
+<select id="duration"><option value="30">30 минут</option><option value="15">15 минут</option></select>
+<button id="timer-button" type="button" class="secondary">Запустить</button>
+<span id="timer" class="clock" role="timer" aria-label="Оставшееся время"></span>
+</div>
+<form id="original"></form>
+</section>
+<section id="analyses">
+<h2>Четыре разбора из варианта 2</h2>
+<p>На листе они оформлены тремя заданиями. В одном нужно выполнить сразу два разбора слова «действуя».</p>
+<details open class="model"><summary>Фонетический разбор «революция»</summary>
+<p><b>Схема.</b> Ударение → слоги → транскрипция → характеристика звуков → число букв и звуков.</p>
+<p><b>Револю́ция.</b> Ре-во-лю́-ци-я, 5 слогов, третий ударный. Школьная транскрипция без специальных знаков редукции — [р’ивал’у́цый’а].</p>
+<table><thead><tr><th>Буква</th><th>Звук</th><th>Характеристика</th></tr></thead><tbody>
+<tr><th scope="row">р</th><td>[р’]</td><td>согласный, звонкий непарный, мягкий парный</td></tr>
+<tr><th scope="row">е</th><td>[и]</td><td>гласный, безударный</td></tr>
+<tr><th scope="row">в</th><td>[в]</td><td>согласный, звонкий парный, твёрдый парный</td></tr>
+<tr><th scope="row">о</th><td>[а]</td><td>гласный, безударный</td></tr>
+<tr><th scope="row">л</th><td>[л’]</td><td>согласный, звонкий непарный, мягкий парный</td></tr>
+<tr><th scope="row">ю</th><td>[у́]</td><td>гласный, ударный</td></tr>
+<tr><th scope="row">ц</th><td>[ц]</td><td>согласный, глухой непарный, твёрдый непарный</td></tr>
+<tr><th scope="row">и</th><td>[ы]</td><td>гласный, безударный</td></tr>
+<tr><th scope="row">я</th><td>[й’]<br>[а]</td><td>согласный, звонкий непарный, мягкий непарный<br>гласный, безударный</td></tr>
+</tbody></table>
+<p><b>9 букв, 10 звуков.</b> Ю после Л обозначает один звук и указывает на мягкость Л. Конечная Я после И обозначает два звука.</p>
+</details>
+<details class="model"><summary>Морфемный разбор «действуя»</summary>
+<p><b>Схема.</b> Окончание → основа → корень → приставки, суффиксы, постфиксы, если они есть.</p>
+<p>«<b>Действуя</b> осознанно, целенаправленно и планомерно, ты бережёшь свои силы, нервы и время».</p>
+<p><b>Дей-ств-у-я.</b> Корень <b>-дей-</b>, суффиксы <b>-ств-</b>, <b>-у-</b>, формообразующий суффикс деепричастия <b>-я</b>. Основа без формообразующего суффикса — <b>действу-</b>. Деепричастие неизменяемое, окончания нет.</p>
+<p><a href="https://gufo.me/dict/tikhonov/%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%BE%D0%B2%D0%B0%D1%82%D1%8C">Морфемный словарь Тихонова</a></p>
+</details>
+<details class="model"><summary>Словообразовательный разбор «действуя»</summary>
+<p><b>Схема для обычного слова.</b> Начальная форма → ближайшее производящее слово → добавленная морфема → способ образования.</p>
+<p><b>Запись для билета.</b> «Действуя» — деепричастие несовершенного вида от <b>действовать</b>. От формы «действуют» выделяем основу настоящего времени <b>действу-</b> и добавляем формообразующий суффикс <b>-я</b>.</p>
+<p>В курсе Е. И. Литневской это образование формы глагола. Если дополнительно спрашивают о происхождении самого глагола, в синхронном словообразовательном словаре Тихонова «действовать» стоит в начале словообразовательного гнезда. Сравни с образованием отдельного слова: <i>груз → грузчик</i>, добавляется <i>-чик-</i>, способ суффиксальный.</p>
+<p><a href="https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/otrazhenie-morfemnogo-sostava-slova-i-ego-slovoobrazovatelnykh-otnosheniy-v-slovaryakh">Схема разбора по Литневской</a> · <a href="https://gramota.ru/spravka/vopros/321384">Справка о слове «действовать»</a></p>
+</details>
+<details class="model"><summary>Морфологический разбор «о лете»</summary>
+<p><b>Схема.</b> Часть речи и вопрос → начальная форма → постоянные признаки → признаки этой формы → роль в предложении.</p>
+<p>«Зимой приятно позволить себе немного помечтать <b>о лете</b>».</p>
+<ol>
+<li><b>Лете</b> — имя существительное. Помечтать о чём? <i>О лете</i>. Начальная форма — <b>лето</b>.</li>
+<li>Постоянные признаки — нарицательное, неодушевлённое, средний род, 2-е склонение.</li>
+<li>Непостоянные признаки — единственное число, предложный падеж.</li>
+<li><b>О лете</b> в предложении — дополнение.</li>
+</ol>
+</details>
+</section>
+<section id="drill">
+<h2>Те же правила на новых словах</h2>
+<p>Шесть коротких вопросов для проверки перед зачётом.</p>
+<form id="practice"></form>
+<h3>Ещё одна письменная попытка</h3>
+<article>
+<ol>
+<li>Сделай фонетический разбор слова <b>лодка</b>.</li>
+<li>Сделай морфемный и словообразовательный разборы слова <b>грузчиков</b> в предложении «Бригадир ждал грузчиков».</li>
+<li>Сделай морфологический разбор слова <b>поставке</b> в предложении «Мы договорились о поставке».</li>
+</ol>
+</article>
+<details><summary>Сверить новые разборы</summary>
+<ol>
+<li><b>Ло́дка</b>, 2 слога, первый ударный, [ло́тка]. Л — [л], согласный, звонкий непарный, твёрдый парный. О — [о́], гласный, ударный. Д — [т], согласный, глухой парный, твёрдый парный. К — [к], согласный, глухой парный, твёрдый парный. А — [а], гласный, безударный. 5 букв, 5 звуков.</li>
+<li><b>Груз-чик-ов.</b> Груз- — корень, -чик- — суффикс, -ов — окончание, грузчик- — основа. Для словообразовательного разбора начальная форма «грузчик», производящее слово «груз». Добавлен -чик-, способ суффиксальный.</li>
+<li><b>Поставке.</b> Имя существительное, о чём? о поставке. Начальная форма — поставка. Нарицательное, неодушевлённое, женский род, 1-е склонение. Единственное число, предложный падеж, дополнение.</li>
+</ol>
+</details>
+</section>
+<section id="keys">
+<h2>Ответы к 25 вопросам с пояснениями</h2>
+<details><summary>Открыть ключ к варианту 2</summary><ol id="answer-key" class="keys-list"></ol></details>
+<p class="muted">Словарная сверка к № 17, 19, 21 и 25. <a href="https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/okonchanie">Окончание и основа</a> · <a href="https://gufo.me/dict/tikhonov/%D0%B7%D0%B0%D1%81%D0%BD%D1%83%D1%82%D1%8C">Заснуть</a> · <a href="https://gufo.me/dict/tikhonov/%D1%81%D0%BE%D0%B6%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5">Сожжение</a> · <a href="https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/razdelnoe-napisanie-ne">Раздельное написание НЕ</a> · <a href="https://gramota.ru/spravka/vopros/317686">Несдобровать</a></p>
+</section>
+</main>
+<noscript><p class="wrap">Чтобы отобразить тест и ключ, открой этот файл в браузере с включённым JavaScript.</p></noscript>
+<script>
+const questions = [
+  ['Что изучает орфоэпия?', ['соотношение звуков и букв','лексическое значение слова','правила литературного произношения','части речи'], [2],
+    'Орфоэпия изучает нормы произношения и ударения. Соотношение букв и звуков изучает графика.'],
+  ['В каких словах есть только глухие согласные?', ['тост','пропасть','штык','ход','печать'], [0,2,3,4],
+    'Тост — [т], [с], [т]. Штык — [ш], [т], [к]. Ход — [х], [т]: конечная Д оглушается. Печать — [п’], [ч’], [т’]. В пропасти есть звонкий [р].'],
+  ['В каком слове ударение падает на второй слог?', ['партер','штемпель','детектив','юриспруденция'], [0],
+    'Парте́р — ударение на втором слоге. Сравни: ште́мпель, детекти́в, юриспруде́нция.'],
+  ['В каких словах букв меньше, чем звуков?', ['мель','съёмка','ёжик','июнь','честные','маяк'], [2,5],
+    'Ёжик и маяк — по 4 буквы и 5 звуков. В словах съёмка и июнь ъ/ь не дают звука, но Ё/Ю дают по два. В слове честные выпадает Т, зато конечная Е после Ы даёт два звука. В слове мель ь уменьшает число звуков.'],
+  ['В каких словах происходит оглушение согласных?', ['просьба','разжечь','отделать','беседка','отрежь','игрушка'], [3,4],
+    'Беседка: Д перед К произносится как [т]. Отрежь: конечная Ж произносится как [ш]. В просьбе и отделать есть озвончение, в разжечь ЗЖ сливаются в звонкий согласный. В игрушке [ш] обозначен буквой Ш.'],
+  ['Как называются слова одной части речи с противоположными значениями?', ['омонимы','синонимы','паронимы','антонимы'], [3],
+    'Антонимы выражают противоположность: свежий — чёрствый хлеб. Синонимы близки по значению, омонимы совпадают по форме, паронимы похожи по форме и различаются по смыслу.'],
+  ['Где выделенное слово употреблено в переносном значении?', ['чёрные мысли','седой старик','искры костра','рёв водопада','тянутся дни','красный закат'], [0,3,4],
+    'Чёрные мысли — мрачные. Рёв водопада — сильный шум. Тянутся дни — время идёт медленно. Попробуй заменить выделенное слово буквальным значением и проверь, сохраняется ли смысл.'],
+  ['Какие фразеологизмы означают «очень быстро»?', ['как с гуся вода','хоть пруд пруди','сломя голову','вытягиваться в струнку','во весь дух'], [2,4],
+    'Сломя голову и во весь дух — очень быстро. Как с гуся вода — всё нипочём. Хоть пруд пруди — очень много. Вытягиваться в струнку — выпрямляться, стоять навытяжку.'],
+  ['В какой строке приведены синонимы?', ['эффективный — эффектный','контуры — очертания — линии — силуэт','свежий (хлеб) — чёрствый (хлеб)','мир (вселенная) — мир (отсутствие войны)','ланиты — пиит — лицедей','свайп — шазамить'], [1],
+    'Контуры, очертания, линии и силуэт близки в контексте описания формы. Эффективный и эффектный — паронимы. Свежий и чёрствый — антонимы. Мир и мир — омонимы.'],
+  ['Выпиши лишнее слово. «Посев семян хвойных пород необходимо проводить в очень оптимальные сроки, когда почва влажная и температура её верхних слоёв достигает 6–8 °C для кедра и 8–10 °C для ели и пихты».', null, ['очень'],
+    '«Оптимальный» уже означает «наиболее подходящий». Достаточно «в оптимальные сроки». В ответ записывают удалённое слово.'],
+  ['Сопоставь существительные и прилагательные по роду. 1) Онтарио (озеро). 2) Кенгуру. 3) Авеню. 4) Кофе. Варианты: а) красивый, б) красивая, в) красивое.', 'match', [2,0,1,0],
+    'Озеро Онтарио — средний род, кенгуру — мужской, авеню — женский по слову улица, кофе — мужской в нейтральной литературной речи. Если речь о провинции Онтарио, её род женский.'],
+  ['Где в родительном падеже множественного числа будет нулевое окончание?', ['пара помидор..','жизнь монгол..','жилища татар..','сто ампер..'], [2,3],
+    'Жилища татар, сто ампер. Запомни форму ампер после числительного. Пара помидоров и жизнь монголов — с окончанием -ов.'],
+  ['Где в именительном падеже множественного числа окончание -ы или -и?', ['мастер..','сторож..','офицер..','директор..','лектор..'], [2,4],
+    'Офицеры, лекторы. Сравни: мастера́, сторожа́, директора́. Проговори две группы вслух.'],
+  ['В какой паре допущена ошибка в образовании краткой формы?', ['злой — зол','славный — славен','тёплый — тепел','здоровый — здоров','отопительный — отопителен'], [4],
+    'Отопительный — относительное прилагательное: «предназначенный для отопления». Обычной краткой формы у него нет. Остальные пары относятся к качественным прилагательным.'],
+  ['Исправь одно выделенное слово. «Самый МОЛОДОЙ сотрудник», «нет ЗАМОРОЗКОВ», «много спелых ВИШЕН», «он более УГРЮМЕЕ».', null, ['угрюмый'],
+    'Поскольку слово «более» уже дано, запиши «угрюмый». Возможны две конструкции: «более угрюмый» и «угрюмее».'],
+  ['При каком способе образования слова используют соединительные гласные?', ['суффиксальный','бессуффиксный','сложение','приставочный'], [2],
+    'При сложении соединяют основы, например лес + степь → лес-о-степь. Соединительная гласная здесь -о-.'],
+  ['У каких слов непроизводная основа?', ['зимой','льёшь','выпить','воздух','левее','возврат'], [1,3],
+    'Льёшь и воздух подходят однозначно. Зимой в значении «в зимнее время» можно разобрать как производное наречие, а как форму существительного зима — с основой зим-. Левее имеет формообразующий суффикс -ее. Если исключить его из основы, лев- тоже непроизводная. В выпить есть вы-, возврат мотивирован словом возвратить. Поэтому «б, г» — ответ из пересланного ключа, а в тренажёре принимаются дополнения «а» и «д» при таком разборе.',
+    [[0,1,3],[1,3,4],[0,1,3,4]]],
+  ['Выпиши слово, которое не является однокоренным. Виновный, повинный, винодел, виновник, невиновный, вина.', null, ['винодел'],
+    'Винодел связан со словом вино, остальные — со словом вина. Для проверки корня сравнивай значение, даже когда буквы совпадают.'],
+  ['Где на листе правильно выделен корень? Выделенная часть повторена в скобках.', ['ушли (шл)','разуть (раз)','заснул (сн)','сожжение (жж)','лжец (лжец)','кольчатый (коль)'], [2,3,5],
+    'В делении за-сн-у-л выделен корень -сн-, который допускает словарь Тихонова. В сожжении — -жж- (сжечь), в кольчатом — -коль- (кольцо). В ушли корень -ш-, Л — суффикс прошедшего времени. В разуть выделена приставка раз-, а в лжец выделено всё слово. Смотри на выделенный фрагмент на фото.'],
+  ['В каком слове нет окончания?', ['наземь','рисковал','храни','глинозём'], [0],
+    'Наземь — неизменяемое наречие. Сравни рисковал□ — рисковала, глинозём□ — глинозёма: в первых формах окончание нулевое.'],
+  ['Где НЕ с выделенным словом пишется раздельно?', [
+    'Лирическая поэзия далеко (НЕ)ВСЕГДА прямой разговор поэта о себе и своих чувствах.',
+    'Молодой человек от смущения (НЕ)ЗНАЛ, куда деваться.',
+    'Эта (НЕ)ПРИЯТНАЯ история надолго осталась в моей памяти.',
+    'Говорил Пётр Иванович (НЕ)ГРОМКО, но убедительно.',
+    'Финал рассказа выглядит как возвращение к (НЕ)РЕШЁННЫМ вопросам.'], [0,1],
+    'Не всегда пишется раздельно и без слова далеко. Не знал — НЕ с глаголом. Неприятная, негромко и нерешённым здесь пишутся слитно. «Негромко, но убедительно» значит «тихо и убедительно».'],
+  ['Где оба выделенных слова пишутся раздельно?', [
+    'Назначение символа состоит ТАК(ЖЕ) в том, ЧТО(БЫ) выразить реалии высшего порядка.',
+    'ЧТО(БЫ) ни говорили тебе, поступай ТАК(ЖЕ), как всегда.',
+    'Гулять (ПО)ЗИМНЕМУ лесу приятно, если ты одет (ПО)ЗИМНЕМУ.',
+    '(В)РОДЕ бы это слово было среднего рода, хотя (В)РОДЕ я немного сомневаюсь.',
+    'Девушки болтали (БЕЗ)УМОЛКУ, (ПО)ОЧЕРЕДИ рассказывая о своих делах.'], [1,4],
+    'Что бы ни, так же, как — раздельно. Без умолку и по очереди — тоже. В первой строке «также, чтобы» слитно. Сравни «по зимнему лесу» и «одет по-зимнему». «Вроде» в обоих случаях слитно.'],
+  ['Где нужно НН? «Когда художники увидели присла(1)ую из Ялты картину Фёдора Васильева „Мокрый луг“, они были потрясе(2)ы: чистая зелень травы, невида(3)ый свет, лёгкий ветерок говорили о необыкнове(4)ом таланте автора».', ['1','2','3','4'], [0,2,3],
+    'Присланную, невиданный, необыкновенном пишем с НН. Потрясены — краткое страдательное причастие с одной Н.'],
+  ['В каких рядах во всех словах пропущена одна и та же буква?', ['ар..стократ, м..нистерство, д..визион','оз..ряться, просм..треть, м..рячок','зап..реть, д..ревья, выст..лить','выск..чка, г..ризонт, стр..тегия','расст..лается, пр..оритет, ум..ротворение'], [0,2,4],
+    'Аристократ, министерство, дивизион — И. Запереть, деревья, выстелить — Е. Расстилается, приоритет, умиротворение — И. В строке б озаряться пишется с А, а в строке г стратегия с А, остальные пропуски в этих двух рядах — О.'],
+  ['В каких рядах во всех словах пропущена одна и та же буква?', ['по..пустить, о..бросить, о..стать','во..местить, не..добровать, ..дание','супер..гра, пред..юньский, без..скусный','пр..брежный, пр..давать (значение), пр..ставить (к стене)','ад..ютант, с..ёжиться, меж..языковой'], [3,4],
+    'Прибрежный, придавать, приставить — И. Адъютант, съёжиться, межъязыковой — Ъ. В а подпустить с Д, отбросить и отстать с Т. В б возместить и здание с З, несдобровать с С. В в суперигра с И, предыюньский и безыскусный с Ы.']
+];
+
+const practice = [
+  ['В каких словах все согласные глухие?', ['кот','нож','ход','пруд','печь'], [0,2,4],
+    'Кот, ход, печь. В словах нож и пруд конечные согласные оглушаются, но [н] и [р] остаются звонкими.'],
+  ['Где ударение на втором слоге?', ['торты','каталог','квартал','бухгалтер'], [2,3],
+    'Кварта́л, бухга́лтер. Сравни: то́рты, катало́г.'],
+  ['Где звуков больше, чем букв?', ['вьюга','яблоко','солнце','поёт'], [1,3],
+    'В яблоке Я стоит в начале, в поёт Ё стоит после гласной. Во вьюге два звука Ю и отсутствие звука у ь компенсируются.'],
+  ['Где оба слова надо написать раздельно?', ['(ЧТО)БЫ ни случилось, поступай (ТАК)ЖЕ, как вчера.','Он ушёл, (ЧТО)БЫ успеть, (ПРИ)ЧЁМ очень рано.','(ПО)ЗИМНЕМУ лесу шёл человек, одетый (ПО)ЗИМНЕМУ.'], [0],
+    'Что бы ни и так же, как — раздельно. Чтобы и причём — слитно. По зимнему лесу — раздельно, одет по-зимнему — через дефис.'],
+  ['Где пишется НН? «На деревя(1)ом столе лежали подписа(2)ые документы, бумаги были скрепле(3)ы».', ['1','2','3'], [0,1],
+    'Деревянном и подписанные — НН, скреплены — одна Н в кратком причастии.'],
+  ['В каком ряду во всех словах нужна одинаковая буква?', ['по..писать, о..править, по..ставить','пр..чалить, пр..клеить, пр..брежный','пост..ндустриальный, меж..нститутский, без..дейный'], [1],
+    'Причалить, приклеить, прибрежный — И. Подписать, отправить, подставить — Д, Т, Д. Постиндустриальный, межинститутский, безыдейный — И, И, Ы.']
+];
+const letters = 'абвгде';
+const nouns = ['Онтарио (озеро)', 'кенгуру', 'авеню', 'кофе'];
+const adjectives = ['красивый', 'красивая', 'красивое'];
+
+function isNumbered(options) {
+  return Array.isArray(options) && options.every(option => /^\d+$/.test(option));
+}
+
+function answerLabel([, options, expected]) {
+  if (!options) return expected.join(' / ');
+  if (options === 'match') return expected.map((value, index) => (index + 1) + '–' + letters[value]).join(', ');
+  return expected.map(value => isNumbered(options) ? options[value] : letters[value]).join(', ');
+}
+
+function makeAnswer(key) {
+  const [, options, expected, explanation] = key;
+  const line = document.createElement('span');
+  const answer = document.createElement('strong');
+  answer.textContent = answerLabel(key);
+  const descriptions = Array.isArray(options) && !isNumbered(options)
+    ? ' · ' + expected.map(value => options[value]).join(' / ')
+    : '';
+  line.append(answer, descriptions, document.createElement('br'), explanation);
+  return line;
+}
+
+function button(text, type = 'button', secondary = false) {
+  const control = document.createElement('button');
+  control.type = type;
+  control.textContent = text;
+  if (secondary) control.className = 'secondary';
+  return control;
+}
+
+function matchingInputs(field) {
+  const group = document.createElement('div');
+  group.className = 'match';
+  const controls = nouns.map((noun, index) => {
+    const label = document.createElement('label');
+    const select = document.createElement('select');
+    select.add(new Option('—', ''));
+    adjectives.forEach((value, choice) => select.add(new Option(letters[choice] + ') ' + value, choice)));
+    label.append((index + 1) + ') ' + noun, select);
+    group.append(label);
+    return select;
+  });
+  field.append(group);
+  return () => controls.every(control => control.value !== '') ? controls.map(control => Number(control.value)) : [];
+}
+
+function quizItem(data, id) {
+  const [question, options, expected, , alternatives = []] = data;
+  const field = document.createElement('fieldset');
+  const title = document.createElement('legend');
+  title.id = id;
+  title.textContent = question;
+  field.append(title);
+  let readAnswer;
+
+  if (options === 'match') {
+    readAnswer = matchingInputs(field);
+  } else if (options) {
+    const group = document.createElement('div');
+    group.className = 'options';
+    const controls = options.map((option, index) => {
+      const label = document.createElement('label');
+      const input = document.createElement('input');
+      input.type = expected.length > 1 ? 'checkbox' : 'radio';
+      input.name = id;
+      label.append(input, (isNumbered(options) ? '' : letters[index] + ') ') + option);
+      group.append(label);
+      return input;
+    });
+    field.append(group);
+    readAnswer = () => controls.flatMap((control, index) => control.checked ? [index] : []);
+  } else {
+    const input = document.createElement('input');
+    input.type = 'text';
+    input.autocomplete = 'off';
+    input.spellcheck = false;
+    input.setAttribute('aria-labelledby', id);
+    field.append(input);
+    readAnswer = () => {
+      const value = input.value.trim().toLowerCase().replaceAll('ё', 'е').replace(/[.!?]+$/, '');
+      return value ? [value] : [];
+    };
+  }
+
+  const feedback = document.createElement('p');
+  feedback.className = 'feedback';
+  feedback.hidden = true;
+  field.append(feedback);
+  return {
+    field,
+    result: 'blank',
+    check() {
+      const selected = readAnswer();
+      const matches = [expected, ...alternatives].some(key =>
+        key.length === selected.length && key.every((value, index) => value === selected[index]));
+      this.result = selected.length ? (matches ? 'correct' : 'wrong') : 'blank';
+      field.className = selected.length ? this.result : '';
+      feedback.hidden = !selected.length;
+      feedback.replaceChildren(matches ? 'Верно. ' : 'Ответ. ', makeAnswer(data));
+    },
+    reset() {
+      this.result = 'blank';
+      field.hidden = false;
+      field.className = '';
+      feedback.hidden = true;
+    },
+    setNumber(number) {
+      title.textContent = number + '. ' + question;
+    }
+  };
+}
+
+function renderQuiz(id, data) {
+  const form = document.getElementById(id);
+  const items = data.map((entry, index) => {
+    const item = quizItem(entry, id + '-question-' + (index + 1));
+    item.setNumber(index + 1);
+    form.append(item.field);
+    return item;
+  });
+  const actions = document.createElement('div');
+  actions.className = 'actions';
+  const focusErrors = button('Ошибки и пропуски', 'button', true);
+  focusErrors.disabled = true;
+  actions.append(button('Проверить ответы', 'submit'), focusErrors, button('Начать заново', 'reset', true));
+  const score = document.createElement('p');
+  score.setAttribute('role', 'status');
+  form.append(actions, score);
+  let hideCorrect = false;
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    items.forEach(item => item.check());
+    const correct = items.filter(item => item.result === 'correct').length;
+    const blank = items.filter(item => item.result === 'blank').length;
+    focusErrors.disabled = correct === items.length && !hideCorrect;
+    score.textContent = 'Верно ' + correct + ' из ' + items.length + '. Ошибок: ' + (items.length - correct - blank) + '. Пропущено: ' + blank + '.';
+  });
+  focusErrors.addEventListener('click', () => {
+    hideCorrect = !hideCorrect;
+    focusErrors.textContent = hideCorrect ? 'Показать все задания' : 'Ошибки и пропуски';
+    items.forEach(item => { item.field.hidden = hideCorrect && item.result === 'correct'; });
+    if (hideCorrect) items.find(item => !item.field.hidden)?.field.scrollIntoView();
+  });
+  form.addEventListener('reset', () => {
+    hideCorrect = false;
+    focusErrors.textContent = 'Ошибки и пропуски';
+    focusErrors.disabled = true;
+    score.textContent = '';
+    items.forEach(item => item.reset());
+    form.scrollIntoView();
+  });
+}
+
+renderQuiz('original', questions);
+renderQuiz('practice', practice);
+const answerKey = document.getElementById('answer-key');
+questions.forEach(question => {
+  const item = document.createElement('li');
+  item.append(makeAnswer(question));
+  answerKey.append(item);
+});
+
+const timer = document.getElementById('timer');
+const timerButton = document.getElementById('timer-button');
+const duration = document.getElementById('duration');
+let interval = null;
+function stopTimer() {
+  clearInterval(interval);
+  interval = null;
+  duration.disabled = false;
+  timerButton.textContent = 'Запустить';
+}
+timerButton.addEventListener('click', () => {
+  if (interval !== null) {
+    stopTimer();
+    timer.textContent = 'Отсчёт остановлен';
+    return;
+  }
+  const deadline = Date.now() + Number(duration.value) * 60000;
+  duration.disabled = true;
+  timerButton.textContent = 'Остановить';
+  const tick = () => {
+    const seconds = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+    timer.textContent = Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0');
+    if (!seconds) {
+      stopTimer();
+      timer.textContent = 'Время вышло';
+    }
+  };
+  interval = setInterval(tick, 250);
+  tick();
+});
+</script>
+</body>
+</html>
